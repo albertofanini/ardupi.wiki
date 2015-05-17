@@ -27,4 +27,7 @@ node.getSensor(10).addValueChangeListener(new ValueChangeListener() {
 	}
 });
 
+// start i2c message polling
+bus.startCommunication();
+
 ```
