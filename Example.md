@@ -1,5 +1,3 @@
-## Example
-
 Create a new project on your favourite IDE and add ArduPi as external library. At the moment I'm not providing a release jar, so you have to build it or use Eclipse as IDE and add ArduPi to your dependencies.
 
 ```java
