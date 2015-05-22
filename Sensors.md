@@ -8,3 +8,5 @@ At the moment, ArduPi supports these sensors:
 * **Voltmeter**: It uses an analog pin (tested with a light sensor - used as resistor - and voltage input)
 * **DHT11**: temperature and humidity sensor
 * **RC522**: RFID card reader
+
+You can open a new issue as enhancement if you need other sensors.
